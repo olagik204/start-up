@@ -1,0 +1,261 @@
+/* ===== STYLE GLOBAL ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f5f7fa;
+  color: #333;
+  scroll-behavior: smooth; /* liens vers les sections */
+}
+
+/* ===== ENTÊTE ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #0D0D0D;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo-img {
+  width: 60px;
+  height: auto;
+}
+
+header div a {
+  color:plum;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+header div a:hover {
+  color: #ffffff;
+}
+
+/* ===== SECTION ACCUEIL ===== */
+.intro {
+  padding: 50px 20px;
+  text-align: center;
+  background: linear-gradient(120deg, #0D0D0D,plum);
+  color: white;
+}
+
+.intro h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.intro span {
+  color: purple;
+}
+
+.intro p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+/* ===== SECTION SERVICES ===== */
+.services {
+  padding: 50px 20px;
+  background-color: #f0f2f5;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #0D0D0D;
+}
+
+.offres {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.carte-service {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.carte-service:hover {
+  transform: translateY(-5px);
+}
+
+.carte-service img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.carte-service h3 {
+  margin-bottom: 10px;
+  color: #0D0D0D;
+}
+
+.carte-service p {
+  margin-bottom: 10px;
+}
+
+.prix {
+  font-weight: bold;
+  color: plum;
+}
+
+/* ===== SECTION INNOVATION ===== */
+.innovation {
+  padding: 50px 20px;
+  background-color: #ffffff;
+}
+
+.innovation h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #0D0D0D;
+}
+
+.innovation-contenu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.innovation-img {
+  max-width: 350px;
+  border-radius: 10px;
+}
+
+.innovation-texte {
+  max-width: 600px;
+}
+
+.innovation-texte h3 {
+  margin-bottom: 15px;
+  color: #0D0D0D;
+}
+
+.innovation-texte p {
+  margin-bottom: 15px;
+}
+
+.valeurs {
+  margin-top: 20px;
+}
+
+.valeurs h4 {
+  margin-bottom: 10px;
+}
+
+.valeurs ul {
+  list-style-type: none;
+}
+
+.valeurs ul li {
+  background-color: #f0f2f5;
+  margin-bottom: 5px;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+/* ===== FORMULAIRE DE CONTACT ===== */
+form {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0D0D0D;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color:plum;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+form button:hover {
+  background-color:blanchedalmond;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #0D0D0D;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+footer a {
+  color:plum;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer .footer-contenu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.footer-logo img {
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.footer-logo h3 {
+  display: inline-block;
+  vertical-align: middle;
+  color: plum;
+}
+.
